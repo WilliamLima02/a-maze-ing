@@ -1,0 +1,18 @@
+# A-Maze-ing configuration file
+
+# Maze dimensions
+WIDTH=20
+HEIGHT=15
+
+# Entrance and exit coordinates
+ENTRY=0,0
+EXIT=19,14
+
+# Output configuration
+OUTPUT_FILE=output_maze.txt
+
+# Generation mode
+PERFECT=False
+
+# Random seed
+SEED=42
